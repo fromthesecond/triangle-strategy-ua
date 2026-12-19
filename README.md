@@ -25,8 +25,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dialects-dark.svg"><img src="assets/dialects-light.svg" alt="Говірки регіонів: Есфрост, Ґленбрук, Гайзант" width="100%"></picture>
 
 <table><tr>
-<td width="33%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/region-esfrost-dark.svg"><img src="assets/region-esfrost-light.svg" alt="Есфрост" width="100%"></picture></td>
-<td width="33%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/region-glenbrook-dark.svg"><img src="assets/region-glenbrook-light.svg" alt="Ґленбрук" width="100%"></picture></td>
+<td width="33%"><img src="assets/r01.webp" alt="Есфрост"></td>
+<td width="33%"><img src="assets/r02.webp" alt="Ґленбрук"></td>
 <td width="33%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/region-hyzante-dark.svg"><img src="assets/region-hyzante-light.svg" alt="Гайзант" width="100%"></picture></td>
 </tr></table>
 
@@ -35,22 +35,23 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/graphics-dark.svg"><img src="assets/graphics-light.svg" alt="Відеоролики, текстури, шрифти" width="100%"></picture>
 
 <p align="center">
-  <img src="assets/battle-start.gif" alt="Банер «Бій починається»" width="100%">
-  <img src="assets/battle-win.gif" alt="Банер «Перемога!»" width="100%">
-  <img src="assets/battle-lose.gif" alt="Банер «Битву програно»" width="100%">
+  <img src="assets/a01.webp" alt="Банер «Бій починається»" width="100%">
+  <img src="assets/a02.webp" alt="Банер «Перемога!»" width="100%">
+  <img src="assets/a03.webp" alt="Банер «Битву програно»" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/battle-popups.png" alt="Спливні написи в бою й підвищення класу: оригінал і переклад" width="100%"><br>
+  <img src="assets/t01.webp" alt="Спливні написи в бою й підвищення класу: оригінал і переклад" width="100%"><br>
   <sub>Зверху оригінал, знизу переклад</sub>
 </p>
 
 ## Галерея
 
-<table><tr><td width="33%"><img src="assets/screen-1.jpg" alt="Скриншот 1"></td><td width="33%"><img src="assets/screen-2.jpg" alt="Скриншот 2"></td><td width="33%"><img src="assets/screen-3.jpg" alt="Скриншот 3"></td></tr><tr><td width="33%"><img src="assets/screen-4.jpg" alt="Скриншот 4"></td><td width="33%"><img src="assets/screen-5.jpg" alt="Скриншот 5"></td><td width="33%"><img src="assets/screen-6.jpg" alt="Скриншот 6"></td></tr></table>
+<table><tr><td width="33%"><a href="assets/g01.webp"><img src="assets/g01.webp" alt="Скриншот 1"></a></td><td width="33%"><a href="assets/g02.webp"><img src="assets/g02.webp" alt="Скриншот 2"></a></td><td width="33%"><a href="assets/g03.webp"><img src="assets/g03.webp" alt="Скриншот 3"></a></td></tr><tr><td width="33%"><a href="assets/g04.webp"><img src="assets/g04.webp" alt="Скриншот 4"></a></td><td width="33%"><a href="assets/g05.webp"><img src="assets/g05.webp" alt="Скриншот 5"></a></td><td width="33%"><a href="assets/g06.webp"><img src="assets/g06.webp" alt="Скриншот 6"></a></td></tr><tr><td width="33%"><a href="assets/g07.webp"><img src="assets/g07.webp" alt="Скриншот 7"></a></td><td width="33%"><a href="assets/g08.webp"><img src="assets/g08.webp" alt="Скриншот 8"></a></td><td width="33%"><a href="assets/g09.webp"><img src="assets/g09.webp" alt="Скриншот 9"></a></td></tr><tr><td width="33%"><a href="assets/g10.webp"><img src="assets/g10.webp" alt="Скриншот 10"></a></td><td width="33%"><a href="assets/g11.webp"><img src="assets/g11.webp" alt="Скриншот 11"></a></td><td width="33%"><a href="assets/g12.webp"><img src="assets/g12.webp" alt="Скриншот 12"></a></td></tr></table>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/video-dark.svg"><img src="assets/video-light.svg" alt="Відео з гри незабаром" width="100%"></picture>
+  <a href="https://www.youtube.com/watch?v=DNaQK5n07Qk"><img src="assets/v01.webp" alt="Відео з грою на YouTube" width="100%"></a><br>
+  <sub>Натисніть, щоб переглянути відео на YouTube</sub>
 </p>
 
 ## Як перевіряли текст
@@ -70,6 +71,10 @@
 ## Встановлення
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/install-dark.svg"><img src="assets/install-light.svg" alt="Встановлення в чотири кроки" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/explorer-dark.svg"><img src="assets/explorer-light.svg" alt="Так має виглядати тека Paks" width="100%"></picture>
+
+<p align="center"><sub>Так має виглядати тека Paks після встановлення</sub></p>
 
 Англійську версію гри переклад не зачіпає, до неї можна повернутися будь-коли.
 
