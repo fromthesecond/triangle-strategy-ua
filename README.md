@@ -41,17 +41,15 @@
 </p>
 
 <p align="center">
-  <img src="assets/t01.webp" alt="Спливні написи в бою й підвищення класу: оригінал і переклад" width="100%"><br>
-  <sub>Зверху оригінал, знизу переклад</sub>
+  <img src="assets/t01.webp" alt="Спливні написи в бою й підвищення класу: оригінал і переклад" width="100%">
 </p>
 
 ## Галерея
 
-<table><tr><td width="33%"><a href="assets/g01.webp"><img src="assets/g01.webp" alt="Скриншот 1"></a></td><td width="33%"><a href="assets/g02.webp"><img src="assets/g02.webp" alt="Скриншот 2"></a></td><td width="33%"><a href="assets/g03.webp"><img src="assets/g03.webp" alt="Скриншот 3"></a></td></tr><tr><td width="33%"><a href="assets/g04.webp"><img src="assets/g04.webp" alt="Скриншот 4"></a></td><td width="33%"><a href="assets/g05.webp"><img src="assets/g05.webp" alt="Скриншот 5"></a></td><td width="33%"><a href="assets/g06.webp"><img src="assets/g06.webp" alt="Скриншот 6"></a></td></tr><tr><td width="33%"><a href="assets/g07.webp"><img src="assets/g07.webp" alt="Скриншот 7"></a></td><td width="33%"><a href="assets/g08.webp"><img src="assets/g08.webp" alt="Скриншот 8"></a></td><td width="33%"><a href="assets/g09.webp"><img src="assets/g09.webp" alt="Скриншот 9"></a></td></tr><tr><td width="33%"><a href="assets/g10.webp"><img src="assets/g10.webp" alt="Скриншот 10"></a></td><td width="33%"><a href="assets/g11.webp"><img src="assets/g11.webp" alt="Скриншот 11"></a></td><td width="33%"><a href="assets/g12.webp"><img src="assets/g12.webp" alt="Скриншот 12"></a></td></tr></table>
+<table><tr><td width="33%"><a href="assets/g01.webp"><img src="assets/g01.webp" alt="Скриншот 1"></a></td><td width="33%"><a href="assets/g02.webp"><img src="assets/g02.webp" alt="Скриншот 2"></a></td><td width="33%"><a href="assets/g03.webp"><img src="assets/g03.webp" alt="Скриншот 3"></a></td></tr><tr><td width="33%"><a href="assets/g04.webp"><img src="assets/g04.webp" alt="Скриншот 4"></a></td><td width="33%"><a href="assets/g05.webp"><img src="assets/g05.webp" alt="Скриншот 5"></a></td><td width="33%"><a href="assets/g06.webp"><img src="assets/g06.webp" alt="Скриншот 6"></a></td></tr><tr><td width="33%"><a href="assets/g07.webp"><img src="assets/g07.webp" alt="Скриншот 7"></a></td><td width="33%"><a href="assets/g08.webp"><img src="assets/g08.webp" alt="Скриншот 8"></a></td><td width="33%"><a href="assets/g09.webp"><img src="assets/g09.webp" alt="Скриншот 9"></a></td></tr></table>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=DNaQK5n07Qk"><img src="assets/v01.webp" alt="Відео з грою на YouTube" width="100%"></a><br>
-  <sub>Натисніть, щоб переглянути відео на YouTube</sub>
+  <a href="https://www.youtube.com/watch?v=DNaQK5n07Qk"><img src="assets/v01.webp" alt="Відео з грою на YouTube" width="100%"></a>
 </p>
 
 ## Як перевіряли текст
@@ -73,8 +71,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/install-dark.svg"><img src="assets/install-light.svg" alt="Встановлення в чотири кроки" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/explorer-dark.svg"><img src="assets/explorer-light.svg" alt="Так має виглядати тека Paks" width="100%"></picture>
-
-<p align="center"><sub>Так має виглядати тека Paks після встановлення</sub></p>
 
 Англійську версію гри переклад не зачіпає, до неї можна повернутися будь-коли.
 
