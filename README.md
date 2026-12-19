@@ -1,9 +1,12 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Triangle Strategy українською" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Triangle Strategy українською: українізатор для PC" width="100%"></picture>
 </p>
 
+<p align="center"><b>Неофіційний український переклад Triangle Strategy для PC (Steam).</b><br>
+Перекладено весь текст гри: діалоги всіх сюжетних гілок і чотирьох кінцівок, меню, навички, предмети й довідник. Текстури та спливні написи в бою перемальовано, відеобанери перероблено покадрово, додано шрифти з кирилицею.</p>
+
 <p align="center">
-  <a href="../../releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Завантажити переклад" height="68"></picture></a>
+  <a href="../../releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Завантажити українізатор Triangle Strategy" height="60"></picture></a>
 </p>
 <p align="center">
   <a href="https://donatello.to/rmkvchk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-donate-dark.svg"><img src="assets/btn-donate-light.svg" alt="Підтримати на Donatello" height="52"></picture></a>&nbsp;&nbsp;
@@ -46,7 +49,7 @@
 
 ## Галерея
 
-<table><tr><td width="33%"><a href="assets/g01.webp"><img src="assets/g01.webp" alt="Скриншот 1"></a></td><td width="33%"><a href="assets/g02.webp"><img src="assets/g02.webp" alt="Скриншот 2"></a></td><td width="33%"><a href="assets/g03.webp"><img src="assets/g03.webp" alt="Скриншот 3"></a></td></tr><tr><td width="33%"><a href="assets/g04.webp"><img src="assets/g04.webp" alt="Скриншот 4"></a></td><td width="33%"><a href="assets/g05.webp"><img src="assets/g05.webp" alt="Скриншот 5"></a></td><td width="33%"><a href="assets/g06.webp"><img src="assets/g06.webp" alt="Скриншот 6"></a></td></tr><tr><td width="33%"><a href="assets/g07.webp"><img src="assets/g07.webp" alt="Скриншот 7"></a></td><td width="33%"><a href="assets/g08.webp"><img src="assets/g08.webp" alt="Скриншот 8"></a></td><td width="33%"><a href="assets/g09.webp"><img src="assets/g09.webp" alt="Скриншот 9"></a></td></tr></table>
+<table><tr><td width="33%"><a href="assets/g01.webp"><img src="assets/g01.webp" alt="Triangle Strategy українською: титульний екран"></a></td><td width="33%"><a href="assets/g02.webp"><img src="assets/g02.webp" alt="Triangle Strategy українською: характеристики Сереноа"></a></td><td width="33%"><a href="assets/g03.webp"><img src="assets/g03.webp" alt="Triangle Strategy українською: критичний удар у бою"></a></td></tr><tr><td width="33%"><a href="assets/g04.webp"><img src="assets/g04.webp" alt="Triangle Strategy українською: підказка про навички"></a></td><td width="33%"><a href="assets/g05.webp"><img src="assets/g05.webp" alt="Triangle Strategy українською: діалог Роланда"></a></td><td width="33%"><a href="assets/g06.webp"><img src="assets/g06.webp" alt="Triangle Strategy українською: діалог Драгана"></a></td></tr><tr><td width="33%"><a href="assets/g07.webp"><img src="assets/g07.webp" alt="Triangle Strategy українською: діалог Ґустадольфа"></a></td><td width="33%"><a href="assets/g08.webp"><img src="assets/g08.webp" alt="Triangle Strategy українською: налаштування мови"></a></td><td width="33%"><a href="assets/g09.webp"><img src="assets/g09.webp" alt="Triangle Strategy українською: характеристики Ерадора"></a></td></tr></table>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=DNaQK5n07Qk"><img src="assets/v01.webp" alt="Відео з грою на YouTube" width="100%"></a>
