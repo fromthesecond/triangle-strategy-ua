@@ -1,9 +1,10 @@
+<h1 align="center">Українізатор Triangle Strategy</h1>
+
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Triangle Strategy українською: українізатор для PC" width="100%"></picture>
 </p>
 
-<p align="center"><b>Неофіційний український переклад Triangle Strategy для PC (Steam).</b><br>
-Перекладено весь текст гри: діалоги всіх сюжетних гілок і чотирьох кінцівок, меню, навички, предмети й довідник. Текстури та спливні написи в бою перемальовано, відеобанери перероблено покадрово, додано шрифти з кирилицею.</p>
+<p align="center">Неофіційний переклад для PC (Steam). Перекладено весь текст гри: діалоги всіх сюжетних гілок і чотирьох кінцівок, меню, навички, предмети й довідник. Текстури та спливні написи в бою перемальовано, відеобанери перероблено покадрово, додано шрифти з кирилицею.</p>
 
 <p align="center">
   <a href="../../releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Завантажити українізатор Triangle Strategy" height="60"></picture></a>
