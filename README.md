@@ -4,7 +4,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Triangle Strategy українською: українізатор для PC" width="100%"></picture>
 </p>
 
-<p align="center">Неофіційний переклад для PC (Steam). Перекладено весь текст гри: діалоги всіх сюжетних гілок і чотирьох кінцівок, меню, навички, предмети й довідник. Текстури та спливні написи в бою перемальовано, відеобанери перероблено покадрово, додано шрифти з кирилицею.</p>
+<p align="center">Безкоштовний неофіційний переклад для PC (Steam). Перекладено весь текст гри: діалоги всіх сюжетних гілок і чотирьох кінцівок, меню, навички, предмети й довідник. Текстури та спливні написи в бою перемальовано, відеобанери перероблено покадрово, додано шрифти з кирилицею.</p>
 
 <p align="center">
   <a href="../../releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Завантажити українізатор Triangle Strategy" height="60"></picture></a>
@@ -18,23 +18,35 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="21 700+ реплік, 1200+ назв, 4 кінцівки, 48 місій, 9 видів перевірки" width="100%"></picture>
 </p>
 
-## Про переклад
+## Triangle Strategy українською
+
+Triangle Strategy – тактична RPG від Square Enix і Artdink у стилі HD-2D: піксельні персонажі на об’ємних мапах, як в Octopath Traveler. Це японська рольова гра (JRPG) у дусі Final Fantasy Tactics і Tactics Ogre: покрокові бої на клітинках, де важать висота, напрямок удару й стихії на полі бою.
+
+Події розгортаються на континенті Норзелія, де три держави, Ґленбрук, Есфрост і Гайзант, ділять сіль і залізо. Гравець веде Сереноа Вольффорта, спадкоємця дому Вольффорт, а найважливіші рішення загін ухвалює голосуванням на Терезах Переконань. Від вибору залежить, яким шляхом піде сюжет і яку з чотирьох кінцівок ви побачите. Тепер усю цю історію можна пройти українською.
+
+## Українська локалізація Triangle Strategy
+
+Локалізація охоплює всю гру: сюжет, бої, табір, кузню, довідник і хронологію подій. Переклад зроблено з англійської версії, а глосарій звірено з японським оригіналом.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" alt="ШІ під контролем людини, глосарій, повнота перекладу, художній стиль, стосунки персонажів" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/extras-dark.svg"><img src="assets/extras-light.svg" alt="Зрозуміліше за оригінал, 178 типових помилок, імена за правописом" width="100%"></picture>
 
-### Говірки
+### Говірки регіонів
+
+Кожна держава Норзелії говорить по-своєму, тож у перекладі Triangle Strategy прості люди мають свої говірки, а знать і духовенство – літературну мову.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dialects-dark.svg"><img src="assets/dialects-light.svg" alt="Говірки регіонів: Есфрост, Ґленбрук, Гайзант" width="100%"></picture>
 
 <table><tr>
-<td width="33%"><img src="assets/r01.webp" alt="Есфрост"></td>
-<td width="33%"><img src="assets/r02.webp" alt="Ґленбрук"></td>
+<td width="33%"><img src="assets/r01.webp" alt="Triangle Strategy українською: Есфрост"></td>
+<td width="33%"><img src="assets/r02.webp" alt="Triangle Strategy українською: Ґленбрук"></td>
 <td width="33%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/region-hyzante-dark.svg"><img src="assets/region-hyzante-light.svg" alt="Гайзант" width="100%"></picture></td>
 </tr></table>
 
-## Перероблена графіка
+## Українізатор Triangle Strategy: графіка, текстури й відео
+
+Українізатор змінює не лише текст. Написи на текстурах перемальовано, відеобанери бою перероблено покадрово зі збереженням ефектів, а для кирилиці додано шрифти, що пасують до стилю гри.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/graphics-dark.svg"><img src="assets/graphics-light.svg" alt="Відеоролики, текстури, шрифти" width="100%"></picture>
 
@@ -48,15 +60,17 @@
   <img src="assets/t01.webp" alt="Спливні написи в бою й підвищення класу: оригінал і переклад" width="100%">
 </p>
 
-## Галерея
+## Скриншоти й відео українською
 
-<table><tr><td width="33%"><a href="assets/g01.webp"><img src="assets/g01.webp" alt="Triangle Strategy українською: титульний екран"></a></td><td width="33%"><a href="assets/g02.webp"><img src="assets/g02.webp" alt="Triangle Strategy українською: характеристики Сереноа"></a></td><td width="33%"><a href="assets/g03.webp"><img src="assets/g03.webp" alt="Triangle Strategy українською: критичний удар у бою"></a></td></tr><tr><td width="33%"><a href="assets/g04.webp"><img src="assets/g04.webp" alt="Triangle Strategy українською: підказка про навички"></a></td><td width="33%"><a href="assets/g05.webp"><img src="assets/g05.webp" alt="Triangle Strategy українською: діалог Роланда"></a></td><td width="33%"><a href="assets/g06.webp"><img src="assets/g06.webp" alt="Triangle Strategy українською: діалог Драгана"></a></td></tr><tr><td width="33%"><a href="assets/g07.webp"><img src="assets/g07.webp" alt="Triangle Strategy українською: діалог Ґустадольфа"></a></td><td width="33%"><a href="assets/g08.webp"><img src="assets/g08.webp" alt="Triangle Strategy українською: налаштування мови"></a></td><td width="33%"><a href="assets/g09.webp"><img src="assets/g09.webp" alt="Triangle Strategy українською: характеристики Ерадора"></a></td></tr></table>
+<table><tr><td width="33%"><a href="assets/g01.webp"><img src="assets/g01.webp" alt="Triangle Strategy українською: титульний екран"></a></td><td width="33%"><a href="assets/g02.webp"><img src="assets/g02.webp" alt="Українізатор Triangle Strategy: характеристики Сереноа"></a></td><td width="33%"><a href="assets/g03.webp"><img src="assets/g03.webp" alt="Українська локалізація Triangle Strategy: критичний удар у бою"></a></td></tr><tr><td width="33%"><a href="assets/g04.webp"><img src="assets/g04.webp" alt="Triangle Strategy українською: підказка про навички"></a></td><td width="33%"><a href="assets/g05.webp"><img src="assets/g05.webp" alt="Українізатор Triangle Strategy: діалог Роланда"></a></td><td width="33%"><a href="assets/g06.webp"><img src="assets/g06.webp" alt="Українська локалізація Triangle Strategy: діалог Драгана"></a></td></tr><tr><td width="33%"><a href="assets/g07.webp"><img src="assets/g07.webp" alt="Triangle Strategy українською: діалог Ґустадольфа"></a></td><td width="33%"><a href="assets/g08.webp"><img src="assets/g08.webp" alt="Українізатор Triangle Strategy: налаштування мови"></a></td><td width="33%"><a href="assets/g09.webp"><img src="assets/g09.webp" alt="Українська локалізація Triangle Strategy: характеристики Ерадора"></a></td></tr></table>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=DNaQK5n07Qk"><img src="assets/v01.webp" alt="Відео з грою на YouTube" width="100%"></a>
 </p>
 
-## Як перевіряли текст
+## Як перевіряли переклад Triangle Strategy
+
+Якість важливіша за швидкість: кожен етап локалізації перевірено окремо, а автор вичитує переклад, проходячи гру українською.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/checks-dark.svg"><img src="assets/checks-light.svg" alt="Сім проходів ШІ і дві перевірки автором" width="100%"></picture>
 
@@ -70,7 +84,9 @@
 8. **Вичитка автором.** Автор проходить гру українською й виправляє помічене, а кожну знахідку поширено на схожі місця в усьому тексті.
 9. **Перевірка в грі.** Шрифти, вміщення в рамки, текстури й ролики перевірено в самій грі.
 
-## Встановлення
+## Як скачати й встановити переклад Triangle Strategy
+
+Скачати українізатор можна безкоштовно кнопкою «Завантажити переклад» угорі сторінки: це архів з файлом перекладу, інструкцією й ліцензією шрифтів. Встановлення займає хвилину.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/install-dark.svg"><img src="assets/install-light.svg" alt="Встановлення в чотири кроки" width="100%"></picture>
 
@@ -78,6 +94,26 @@
 
 Англійську версію гри переклад не зачіпає, до неї можна повернутися будь-коли.
 
-## Умови використання
+## Часті запитання про локалізацію Triangle Strategy
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/terms-dark.svg"><img src="assets/terms-light.svg" alt="Усі права застережено" width="100%"></picture>
+**Переклад безкоштовний?**  
+Так, український переклад Triangle Strategy безкоштовний і завжди таким лишиться.
+
+**З якою версією гри він працює?**  
+З PC-версією Triangle Strategy у Steam.
+
+**Чи перекладено озвучку?**  
+Ні. Озвучку можна обрати англійську або японську в налаштуваннях гри, а українською стають текст, текстури й відеобанери.
+
+**Як оновити переклад?**  
+Скачайте новий архів, розпакуйте його в корінь гри й погодьтеся на заміну файлу.
+
+**Як повернути англійську мову?**  
+Оберіть іншу мову тексту в налаштуваннях. Щоб прибрати переклад повністю, видаліть файл TriangleStrategy_Ukrainian_P.pak з теки Paks.
+
+**Знайшли помилку в перекладі?**  
+Напишіть у [темі в обговореннях Steam](https://steamcommunity.com/app/1850510/discussions/0/613216107597446119/) або автору через кнопку «Написати автору», бажано зі скриншотом.
+
+## Безкоштовний переклад Triangle Strategy: умови використання
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/terms-dark.svg"><img src="assets/terms-light.svg" alt="Усі права захищено" width="100%"></picture>
