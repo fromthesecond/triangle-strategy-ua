@@ -114,6 +114,10 @@ Triangle Strategy – тактична RPG від Square Enix і Artdink у ст
 **Знайшли помилку в перекладі?**  
 Напишіть у [темі в обговореннях Steam](https://steamcommunity.com/app/1850510/discussions/0/613216107597446119/) або автору через кнопку «Написати автору», бажано зі скриншотом.
 
+## Інші переклади автора
+
+[Українізатор Romancing SaGa 2: Revenge of the Seven](https://github.com/fromthesecond/romancing-saga-2-rots) – безкоштовна українська локалізація ще однієї JRPG від Square Enix для PC (Steam).
+
 ## Умови використання перекладу Triangle Strategy
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/terms-dark.svg"><img src="assets/terms-light.svg" alt="Усі права захищено" width="100%"></picture>
